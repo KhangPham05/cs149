@@ -1,0 +1,16 @@
+ 1024  sed -n '250,260p' Makefile
+ 1025  sed -n '174,200p' Makefile
+ 1026  sed -i '' 's/$U\/_zombie\\/$U\/_zombie\\\n\t$U\/_sleep\\/' Makefile
+ 1027  sed -n '174,200p' Makefile
+ 1028  make qemu
+ 1029  brew tap riscv-software-src/riscv\n
+ 1030  brew install riscv-tools\n
+ 1031  brew install qemu\n
+ 1032  make qemu
+ 1033  make qemu CFLAGS="-Wno-error=incompatible-pointer-types"
+ 1034  make qemu LAB=util
+ 1035  sed -n '242,246p' user/usertests.c
+ 1036  sed -i '' 's/^rwsbrk()$/rwsbrk(char *s)/' user/usertests.c
+ 1037  sed -n '242,246p' user/usertests.c
+ 1038  make qemu
+ 1039  cd ~/xv6-labs-2023
