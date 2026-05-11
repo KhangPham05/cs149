@@ -1,0 +1,16 @@
+  995  which mysql\n
+  996  brew services list\n
+  997  brew services start mysql\n
+  998  brew services list\n
+  999  brew services stop mysql
+ 1000  brew services list\n
+ 1001  cd ~
+ 1002  mkdir cs149
+ 1003  cd cs149
+ 1004  git init
+ 1005  git remote add origin https://github.com/KhangPham05/cs149.git
+ 1006  git config --global user.email "khangpham05tv@gmail.com"
+ 1007  git config --global user.name "KhangPham05"\n
+ 1008  mkdir WS_bonus
+ 1009  cd WS_bonus
+ 1010  wget -O out.pdf https://tinyurl.com/yy94jltt
